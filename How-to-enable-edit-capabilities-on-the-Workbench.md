@@ -4,7 +4,7 @@ Follow the instructions below to update your models with the latest published sc
 
 As a workaround, you can duplicate the Simulation or Mesh Operation on the Workbench. Modification will be enabled for the copy. The same can be achieved by copying the entire Project. Also, you can still run simulations and continue editing your setup via the API or the SDK.
 
-### Steps to enable edit capabilities on the Workbench:
+### Steps to enable edit capabilities on the Workbench
 We are going to assume the latest SDK version is `0.0.12` and the latest simulation version is `0.7`, but you should use the values for your SDK. They are found in the release notes.
 1. Update your local SDK installation to the latest version (`0.0.12`)
 1. If you explicitly set the Simulation schema version when you create SimulationSpec objects in your code, update the version number to the latest version (`0.7`):
